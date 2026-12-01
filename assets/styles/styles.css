@@ -3236,8 +3236,8 @@ body.dark-mode {
 @media (max-width: 600px) {
 
     .theme-toggle {
-        top: 18px;
-        right: 95px;
+        top: 5rem;
+        right: 8px;
         width: 34px;
         height: 34px;
     }
