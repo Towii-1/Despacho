@@ -62,7 +62,7 @@ if (footer) {
                     </article>
 
                     <article class="developers__member">
-                        <h3 class="developers__name">Sergio Gracia Casarez</h3>
+                        <h3 class="developers__name">Sergio García Casarez</h3>
                         <p class="developers__role">Desarrollo web</p>
                           <p class="developers__role">sergio123@gmail.com</p>
                     </article>
