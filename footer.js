@@ -56,39 +56,27 @@ if (footer) {
                 <div class="developers__grid">
 
                     <article class="developers__member">
-                        <img class="developers__image"
-                             src="${new URL('./assets/images/desarrollador1.jpg', import.meta.url).href}"
-                             alt="Primer integrante">
-
-                        <h3 class="developers__name">Nombre completo 1</h3>
+                        <h3 class="developers__name">Maria de los Ángeles Leyva Tena</h3>
                         <p class="developers__role">Desarrollo web</p>
+                        <p class="developers__role">55 1977 7016</p>
                     </article>
 
                     <article class="developers__member">
-                        <img class="developers__image"
-                             src="${new URL('./assets/images/desarrollador2.jpg', import.meta.url).href}"
-                             alt="Segundo integrante">
-
-                        <h3 class="developers__name">Nombre completo 2</h3>
+                        <h3 class="developers__name">Sergio Gracia Casarez</h3>
                         <p class="developers__role">Desarrollo web</p>
+                          <p class="developers__role">sergio123@gmail.com</p>
                     </article>
 
                     <article class="developers__member">
-                        <img class="developers__image"
-                             src="${new URL('./assets/images/desarrollador3.jpg', import.meta.url).href}"
-                             alt="Tercer integrante">
-
-                        <h3 class="developers__name">Nombre completo 3</h3>
+                        <h3 class="developers__name">Maximiliano Pille Ponce</h3>
                         <p class="developers__role">Desarrollo web</p>
+                        <p class="developers__role">max34@gmail.com</p>
                     </article>
 
                     <article class="developers__member">
-                        <img class="developers__image"
-                             src="${new URL('./assets/images/desarrollador4.jpg', import.meta.url).href}"
-                             alt="Cuarto integrante">
-
-                        <h3 class="developers__name">Nombre completo 4</h3>
+                        <h3 class="developers__name">Mariana Torres Llamas</h3>
                         <p class="developers__role">Desarrollo web</p>
+                        <p class="developers__role">56 8956 4356</p>
                     </article>
 
                 </div>
